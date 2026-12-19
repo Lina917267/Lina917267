@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/lina-banner.webp" width="100%" alt="Lina — Data Analysis / Mathematics">
+</p>
 
-<!--
-**Lina917267/Lina917267** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Проекты](#01--проекты) · [Публикации](#02--публикации) · [Обо мне](#03--обо-мне)
 
-Here are some ideas to get you started:
+## 01 / Проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[LinaProject](https://github.com/Lina917267/LinaProject)** · Учебные ноутбуки по анализу данных, машинному обучению и нейросетям.
+
+## 02 / Публикации
+
+**Рекомендательные системы и динамическое ценообразование**  
+Сравнение моделей рекомендаций и исследование чувствительности спроса к цене.
+
+**Премия за срочность на рынке ОФЗ**  
+Ожидания по ставкам и процентный риск в доходности облигаций.
+
+## 03 / Обо мне
+
+Изучаю экономику и анализ данных, преподаю математику. Мне интересно, когда модель действительно помогает принять решение.
