@@ -1,18 +1,15 @@
-<img align="right" width="220" src="./assets/nezuko-purple.webp" alt="Нэдзуко смотрит влево, в мягком фиолетовом свете.">
+<img align="right" width="220" src="./assets/nezuko-purple.webp" alt="Nezuko facing left in soft purple light.">
 
-# Привет, я Лина
+# Data Analysis & Econometrics
 
-Изучаю экономику и анализ данных, преподаю математику.  
-Мне интересно, когда модель действительно помогает принять решение.
+## Projects
 
-## Проекты
+[**LinaProject**](https://github.com/Lina917267/LinaProject) · Jupyter notebooks on data analysis, machine learning, and neural networks.
 
-[**LinaProject**](https://github.com/Lina917267/LinaProject) · Учебные ноутбуки в Jupyter по анализу данных, машинному обучению и нейросетям.
+## Publications
 
-## Публикации
+[**Recommender Systems and Dynamic Pricing**](https://eb-journal.ru/wp-content/uploads/2026/12/jekonomicheskij-vestnik-t-5-5-2026.pdf#page=58)  
+*Economic Bulletin*, 2026 · VAK K3 · [Russian journal list: Level 4](https://journalrank.rcsi.science/ru/record-sources/quartiles/30832/)
 
-[**Рекомендательные системы и динамическое ценообразование**](https://eb-journal.ru/wp-content/uploads/2026/12/jekonomicheskij-vestnik-t-5-5-2026.pdf#page=58)  
-«Экономический вестник», 2026 · ВАК К3 · [ЕГПНИ: уровень 4](https://journalrank.rcsi.science/ru/record-sources/quartiles/30832/)
-
-[**Премия за срочность на рынке ОФЗ**](https://www.finance-man.ru/index.php/journal/article/view/3030)  
-«Финансовый менеджмент», 2026 · ВАК К2 · [ЕГПНИ: уровень 3](https://journalrank.rcsi.science/ru/record-sources/quartiles/31131/)
+[**The Term Premium in the Russian Federal Bond Market**](https://www.finance-man.ru/index.php/journal/article/view/3030)  
+*Financial Management*, 2026 · VAK K2 · [Russian journal list: Level 3](https://journalrank.rcsi.science/ru/record-sources/quartiles/31131/)
